@@ -4,11 +4,11 @@
 set -euo pipefail
 
 scratch_dir=$(pwd | sed 's|^/data/ucct/bi/scratch_tmp|/scratch|')
-VEP_CACHE=/data/ucct/bi/references/refgenie/alias/Homo_sapiens_Ensembl_GRCh38/cache_vep/release_116
-VEP_FASTA=/data/ucct/bi/references/refgenie/alias/Homo_sapiens_GATK_GRCh38/fasta/v20181116/Homo_sapiens_assembly38.fasta
+VEP_CACHE=/data/ucct/bi/references/refgenie/alias/homo_sapiens_ensembl_grch38/cache_vep/release_116
+VEP_FASTA=/data/ucct/bi/references/refgenie/alias/homo_sapiens_gatk_grch38/fasta/v20181116/Homo_sapiens_assembly38.fasta
 VEP_IMAGE=/data/ucct/bi/pipelines/singularity-images/ensembl-vep:116.0--pl5321h2a3209d_0
-VEP_PLUGINS=/data/ucct/bi/references/refgenie/alias/Homo_sapiens_Ensembl_GRCh38/cache_vep/Plugins
-DBNSFP_DIR=/data/ucct/bi/references/refgenie/alias/Homo_sapiens_dbNSFP/GRCh38/v5.4
+VEP_PLUGINS=/data/ucct/bi/references/refgenie/alias/homo_sapiens_ensembl_grch38/cache_vep/Plugins
+DBNSFP_DIR=/data/ucct/bi/references/refgenie/alias/homo_sapiens_dbnsfp/grch38/v5.4
 DBNSFP_VARIANTS=${DBNSFP_DIR}/dbNSFP5.4a_grch38.gz
 DBNSFP_GENES=${DBNSFP_DIR}/dbNSFP5.4_ENSG_gene.txt
 DBNSFP_FIELDS=clinvar_id,clinvar_trait,clinvar_OMIM_id,clinvar_Orphanet_id,HGVSc_snpEff,HGVSp_snpEff,SIFT_score,SIFT_pred,Polyphen2_HDIV_score,Polyphen2_HDIV_pred,Polyphen2_HVAR_score,Polyphen2_HVAR_pred,MutationTaster_score,MutationTaster_pred,MutationAssessor_score,MutationAssessor_pred,PROVEAN_score,PROVEAN_pred,VEST4_score,MetaSVM_score,MetaSVM_pred,MetaLR_score,MetaLR_pred,CADD_raw,CADD_phred,GERP++_NR,GERP++_RS,phyloP100way_vertebrate,phastCons100way_vertebrate
