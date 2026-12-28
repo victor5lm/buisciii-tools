@@ -31,11 +31,11 @@ done >> sample_annotation_AS.tsv
 
 # ADD GTEx CONTROLS
 
-tail -n +2 /data/ucct/bi/references/refgenie/alias/hg19/drop_counts/GTEx_wholeblood_gencode29/sampleAnnotation.tsv \
+tail -n +2 /data/ucct/bi/references/refgenie/alias/homo_sapiens_gencode_grch37/drop_counts/GTEx_wholeblood_v29/sampleAnnotation.tsv \
 | cut -f1 | while read control
 do
 
-    echo -e "${control}\tNA\taberrant_splicing\tNA\tNA\tFALSE\tno\tNA\tTRUE\tNA\tgencode29\t/data/ucct/bi/references/refgenie/alias/hg19/drop_counts/GTEx_wholeblood_gencode29"
+    echo -e "${control}\tNA\taberrant_splicing\tNA\tNA\tFALSE\tno\tNA\tTRUE\tNA\tgencode29\t/data/ucct/bi/references/refgenie/alias/homo_sapiens_gencode_grch37/drop_counts/GTEx_wholeblood_v29"
 
 done >> sample_annotation_AS.tsv
 
