@@ -6,10 +6,10 @@ set -euo pipefail
 # Resources for the different annotation software. VEP cache folder must follow the structure homo_sapiens/116_GRCh38/.
 # VEP software version should be the same as the cache folder.
 # The FASTA file for VEP should be the same one used previously for sarek execution.
-VEP_CACHE="/data/ucct/bi/references/refgenie/alias/Homo_sapiens_Ensembl_GRCh38/cache_vep/release_116"
+VEP_CACHE="/data/ucct/bi/references/refgenie/alias/homo_sapiens_ensembl_grch38/cache_vep/release_116"
 VEP_IMAGE="/data/ucct/bi/pipelines/singularity-images/ensembl-vep:116.0--pl5321h2a3209d_0"
-VEP_FASTA="/data/ucct/bi/references/refgenie/alias/Homo_sapiens_GATK_GRCh38/fasta/v20181116/Homo_sapiens_assembly38.fasta"
-DBNSFP_DIR="/data/ucct/bi/references/refgenie/alias/Homo_sapiens_dbNSFP/GRCh38/v5.4"
+VEP_FASTA="/data/ucct/bi/references/refgenie/alias/homo_sapiens_gatk_grch38/fasta/v20181116/Homo_sapiens_assembly38.fasta"
+DBNSFP_DIR="/data/ucct/bi/references/refgenie/alias/homo_sapiens_dbnsfp/grch38/v5.4"
 EXOMISER_APP="/data/ucct/bi/pipelines/exomiser/exomiser-cli-15.1.0/app"
 
 for resource in "$VEP_IMAGE" "$VEP_FASTA" "$VEP_FASTA.fai" \
