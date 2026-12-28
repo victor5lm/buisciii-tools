@@ -274,7 +274,7 @@ main <- function() {
     script <- sub("^--file=", "", grep("^--file=", commandArgs(), value=TRUE)[1])
     helper <- file.path(dirname(normalizePath(script)), "subset_dbnsfp.py")
 
-    db <- Sys.getenv("DBNSFP_VARIANTS", "/data/ucct/bi/references/refgenie/alias/Homo_sapiens_dbNSFP/GRCh38/v5.4/dbNSFP5.4a_grch38.gz")
+    db <- Sys.getenv("DBNSFP_VARIANTS", "/data/ucct/bi/references/refgenie/alias/homo_sapiens_dbnsfp/grch38/v5.4/dbNSFP5.4a_grch38.gz")
     genes_path <- Sys.getenv("DBNSFP_GENES", "dbNSFP_ENSG_gene_GRCh38.txt")
     variant_path <- "vep/variants.table"
     vep_path <- Sys.getenv("MERGE_VEP_FILE", "vep/vep_annot_head.txt")
